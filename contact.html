@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez-nous pour toute question sur la musique ivoirienne">
+    <title>Contact - Musique Populaire Ivoirienne</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="header-top">
+            <div class="container">
+                <span id="clock"><i class="fas fa-calendar-alt"></i> Bienvenue sur votre plateforme musicale ivoirienne</span>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <div class="logo">
+                    <div class="logo-icon"><i class="fas fa-music"></i></div>
+                    <div>
+                        <h1>ZikmuCI</h1>
+                        <p>La culture en mouvement</p>
+                    </div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="articles.html">Articles</a></li>
+                        <li><a href="apropos.html">À propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- PAGE HEADER -->
+    <section class="hero">
+        <div class="container" style="margin-top: -30px;">
+            <h2><i class="fas fa-envelope"></i> Contactez-Nous</h2>
+            <p>Nous sommes à votre écoute pour toute question ou collaboration</p>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <div class="container">
+            
+            <!-- INFORMATIONS DE CONTACT -->
+            <section class="section fade-in">
+                <h2><i class="fas fa-comments"></i> Restons en Contact</h2>
+                <p>Que vous soyez artiste, organisateur d'événements, chercheur, journaliste ou simple passionné de musique ivoirienne, n'hésitez pas à nous contacter. Notre équipe se fera un plaisir de répondre à vos questions et de discuter de vos projets.</p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                    <div style="background: linear-gradient(135deg, var(--orange-ci), var(--vert-ci)); color: white; padding: 2rem; border-radius: 12px; text-align: center;">
+                        <div style="font-size: 2.5rem; margin-bottom: 1rem;"><i class="fas fa-envelope"></i></div>
+                        <h3 style="color: white; margin-bottom: 0.5rem;">Email</h3>
+                        <p style="opacity: 0.9;">contact@musiqueivoirienne.ci</p>
+                        <p style="opacity: 0.9;">redaction@musiqueivoirienne.ci</p>
+                    </div>
+                    
+                    <div style="background: linear-gradient(135deg, var(--vert-ci), var(--orange-ci)); color: white; padding: 2rem; border-radius: 12px; text-align: center;">
+                        <div style="font-size: 2.5rem; margin-bottom: 1rem;"><i class="fas fa-phone"></i></div>
+                        <h3 style="color: white; margin-bottom: 0.5rem;">Téléphone</h3>
+                        <p style="opacity: 0.9;">+225 07 XX XX XX XX</p>
+                        <p style="opacity: 0.9;">Lun - Ven : 9h - 18h</p>
+                    </div>
+                    
+                    <div style="background: linear-gradient(135deg, var(--orange-ci), var(--vert-ci)); color: white; padding: 2rem; border-radius: 12px; text-align: center;">
+                        <div style="font-size: 2.5rem; margin-bottom: 1rem;"><i class="fas fa-map-marker-alt"></i></div>
+                        <h3 style="color: white; margin-bottom: 0.5rem;">Adresse</h3>
+                        <p style="opacity: 0.9;">Abidjan, Cocody</p>
+                        <p style="opacity: 0.9;">Côte d'Ivoire</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FORMULAIRE DE CONTACT -->
+            <section class="section fade-in">
+                <h2><i class="fas fa-pen-fancy"></i> Envoyez-nous un Message</h2>
+                <p style="margin-bottom: 2rem;">Remplissez le formulaire ci-dessous et nous vous répondrons dans les plus brefs délais.</p>
+                
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="nom">Nom complet *</label>
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom et prénom" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Adresse email *</label>
+                        <input type="email" id="email" name="email" placeholder="votre.email@exemple.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="telephone">Téléphone</label>
+                        <input type="tel" id="telephone" name="telephone" placeholder="+225 XX XX XX XX XX">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="sujet">Sujet de votre message *</label>
+                        <select id="sujet" name="sujet" required>
+                            <option value="">-- Sélectionnez un sujet --</option>
+                            <option value="promotion">Promotion d'artiste</option>
+                            <option value="evenement">Couverture d'événement</option>
+                            <option value="collaboration">Proposition de collaboration</option>
+                            <option value="article">Suggestion d'article</option>
+                            <option value="question">Question générale</option>
+                            <option value="autre">Autre sujet</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Votre message *</label>
+                        <textarea id="message" name="message" placeholder="Décrivez votre projet, votre question ou votre demande..." required></textarea>
+                    </div>
+                    
+                    <div class="form-group" style="margin-top: 2rem; text-align: center;">
+                        <button type="submit"><i class="fas fa-paper-plane"></i> Envoyer le message</button>
+                    </div>
+                    
+                    <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 1rem;">
+                        * Champs obligatoires
+                    </p>
+                </form>
+            </section>
+
+            <!-- RÉSEAUX SOCIAUX -->
+            <section class="info-box fade-in text-center">
+                <h3><i class="fas fa-globe"></i> Suivez-nous sur les Réseaux Sociaux</h3>
+                <p style="margin-bottom: 1.5rem;">Restez connectés pour les dernières actualités musicales ivoiriennes</p>
+                <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+                    <a href="#" style="background: white; width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; transition: all 0.3s ease; text-decoration: none; color: #3b5998;" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" style="background: white; width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; transition: all 0.3s ease; text-decoration: none; color: #1da1f2;" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" style="background: white; width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; transition: all 0.3s ease; text-decoration: none; color: #e4405f;" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" style="background: white; width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; transition: all 0.3s ease; text-decoration: none; color: #ff0000;" title="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-music"></i> À propos</h3>
+                    <p>Votre source d'information privilégiée sur la musique populaire ivoirienne et la culture africaine.</p>
+                </div>
+                <div class="footer-section">
+                    <h3><i class="fas fa-link"></i> Navigation</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="articles.html">Articles</a></li>
+                        <li><a href="apropos.html">À propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3><i class="fas fa-share-alt"></i> Suivez-nous</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Musique Populaire Ivoirienne. Tous droits réservés. <i class="fas fa-flag"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
