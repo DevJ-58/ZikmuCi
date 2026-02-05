@@ -6,6 +6,39 @@
 document.addEventListener('DOMContentLoaded', function() {
     
     // ============================================
+    // MENU BURGER
+    // ============================================
+    const burgerMenu = document.getElementById('burgerMenu');
+    const navMenu = document.getElementById('navMenu');
+    const navLinks = document.querySelectorAll('nav a');
+    
+    if (burgerMenu) {
+        burgerMenu.addEventListener('click', function() {
+            burgerMenu.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+        
+        // Fermer le menu quand on clique sur un lien
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                burgerMenu.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+        
+        // Fermer le menu quand on clique en dehors
+        document.addEventListener('click', function(event) {
+            const isClickInsideNav = navMenu.contains(event.target);
+            const isClickOnBurger = burgerMenu.contains(event.target);
+            
+            if (!isClickInsideNav && !isClickOnBurger && navMenu.classList.contains('active')) {
+                burgerMenu.classList.remove('active');
+                navMenu.classList.remove('active');
+            }
+        });
+    }
+    
+    // ============================================
     // NAVIGATION ACTIVE
     // ============================================
     function setActiveNav() {

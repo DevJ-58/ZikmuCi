@@ -48,6 +48,12 @@ header {
     padding: 0.35rem 0;
 }
 
+.header-main .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
 .container {
     max-width: 1400px;
     margin: 0 auto;
@@ -58,7 +64,7 @@ header {
     display: flex;
     align-items: center;
     gap: 0.8rem;
-    margin-bottom: 0.3rem;
+    margin-bottom: 0;
 }
 
 .logo-icon {
@@ -116,8 +122,52 @@ nav a.active {
 }
 
 /* ============================================
-   HERO SECTION
+   MENU BURGER (HAMBURGER MENU)
    ============================================ */
+
+.burger-menu {
+    display: none;
+    flex-direction: column;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    gap: 0.35rem;
+    z-index: 1001;
+}
+
+.burger-menu span {
+    width: 25px;
+    height: 2.5px;
+    background-color: var(--blanc);
+    border-radius: 2px;
+    transition: all 0.3s ease;
+    display: block;
+}
+
+.burger-menu.active span:nth-child(1) {
+    transform: rotate(45deg) translateY(10px);
+}
+
+.burger-menu.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.burger-menu.active span:nth-child(3) {
+    transform: rotate(-45deg) translateY(-10px);
+}
+
+nav {
+    display: flex;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+}
 
 .hero {
     position: relative;
@@ -696,6 +746,47 @@ footer {
         padding: 0 0.8rem;
     }
     
+    .burger-menu {
+        display: flex;
+    }
+    
+    nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: linear-gradient(rgba(0,0,0,0.95), rgba(0,0,0,0.95));
+        flex-direction: column;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+        z-index: 999;
+    }
+    
+    nav.active {
+        max-height: 500px;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        gap: 0;
+        justify-content: flex-start;
+        padding: 1rem 0;
+    }
+    
+    nav a {
+        font-size: 1rem;
+        padding: 0.8rem 1.5rem;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        border-radius: 0;
+    }
+    
+    nav a:hover,
+    nav a.active {
+        background: rgba(255,255,255,0.1);
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    
     .logo h1 {
         font-size: 1.4rem;
     }
@@ -710,16 +801,6 @@ footer {
     
     .hero p {
         font-size: 1rem;
-    }
-    
-    nav ul {
-        flex-direction: column;
-        gap: 0.2rem;
-    }
-    
-    nav a {
-        font-size: 0.85rem;
-        padding: 0.3rem 0.7rem;
     }
     
     .section {
